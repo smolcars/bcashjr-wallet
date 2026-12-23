@@ -12,8 +12,8 @@ The runner builds and starts six services:
 - Two electrs instances, pinned to jasonsopko/electrs commit
   `e04e87459b19333dc25e4610588ba40ca5babf1a`, which understands 164-byte BLAKE headers
   and advertises `NODE_BLAKE2B`, required by Knots 29.4.3 and later to serve post-fork blocks.
-- Two real mempool API backends, pinned to Retropex/mempool commit
-  `4878106c1df7975f9fa14e6d3dd5db956b49e4fb`. These provide the Esplora-compatible wallet endpoints
+- Two real mempool API backends, pinned to Retropex/mempool v3.4-beta10 at commit
+  `32948a8e135234dedb4a087d6bd4a01c1b2cd972`. These provide the Esplora-compatible wallet endpoints
   and mempool acceptance endpoint using node RPC and electrs. Database, pricing and Lightning
   services are disabled. A browser explorer frontend is not needed by these tests.
 
